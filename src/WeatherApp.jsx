@@ -24,7 +24,7 @@ export default function () {
             <p>
                 Hint: Search <b>Kuwait City</b> for hot weather ☀️, 
                 <b> Mawsynram</b> for rainy weather 🌧️,
-                and <b>Yakutsk</b> for cold weather ❄️.
+                and <b>Iceland</b> for cold weather ❄️.
             </p>
         </div>
     )
